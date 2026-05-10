@@ -24,3 +24,6 @@ Per the assignment requirements, I focused on three main things:
 - **Backend**: FastAPI (Python), Sentence-Transformers (Local Embeddings), Gemini API.
 - **Frontend**: React (Vite), Tailwind CSS, Axios.
 - **Data**: Scraped SHL Product Catalog (JSON).
+
+## Deployment
+Backend is deployed on AWS EC2 (ap-south-1) using Docker at http://13.233.43.146:8000. Frontend is deployed on Vercel at https://shl-recommender-seven.vercel.app.

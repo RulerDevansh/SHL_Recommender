@@ -3,6 +3,7 @@ uvicorn
 pydantic
 pydantic-settings
 sentence-transformers
+torch==2.3.0+cpu
 pandas
 numpy
 python-dotenv
